@@ -1,0 +1,12 @@
+# Large files - DO NOT UPLOAD
+models/
+data/
+outputs/
+outputs_*/
+*.safetensors
+*.bin
+wandb/
+__pycache__/
+*.pyc
+.cache/
+unsloth_compiled_cache/
